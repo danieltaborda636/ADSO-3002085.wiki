@@ -26,3 +26,25 @@ lista ordenada :
 enlaces e imagenes:
 enlaces:
 [nombre del enlace](se pone el enlace)
+
+imagenes:
+![texto alternativo](ruta/o/ur de la imagen)
+
+codigo:
+'print()' para mostrar el mensaje
+
+'''python
+def saludar():
+   print("hola,mundito")
+tabla:
+|encabezado 1 | encabezado 2 |
+|dato 1       | dato 2       |
+
+citas 
+> este es el mensaje de ejemplo para citas
+lineas horixontales:
+---
+tabla
+
+
+ 
