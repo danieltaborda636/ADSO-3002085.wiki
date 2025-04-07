@@ -4,7 +4,7 @@ Welcome to the ADSO-3002085 wiki!
 
 |tarea                            |descripcion                                        |prioridad                       |estado     |
 |---------------------------------|---------------------------------------------------|--------------------------------|-----------|
-|imorentar login                  |desarrollar la funcionalidad de inicio de sesion   |alta                            |en progreso|
+|imorentar login                  |desarrollar la funcionalidad de inicio de sesion                            |alta                            |en progreso|
 **hola mundito**
 
 #titulo principal
